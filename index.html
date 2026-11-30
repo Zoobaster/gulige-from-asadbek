@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="kk">
+<html lang="kaa">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -13,28 +13,28 @@ main{min-height:100vh;display:grid;place-items:center;padding:32px 18px;position
 </style>
 </head>
 <body><div class="glow"></div><main><section class="card">
-<div class="eyebrow">арнайы саған арналған</div><div class="heart">💗</div>
+<div class="eyebrow">Саған арнаўлы</div><div class="heart">💗</div>
 <h1>Гүлиге, Асадбектен</h1>
-<p class="sub">Гүли, жүрегімде жүрген сөздерімді саған жеткізгім келеді…</p>
-<button class="btn" id="apology">Кешірші мені, Гүли ❤️</button>
-<button class="btn secondary" id="music" aria-pressed="false">♪ Әуенді қосу</button>
-<div class="player" id="player" aria-label="YouTube музыка плеері"></div>
+<p class="sub">Гүли, жүрегимдеги сөзлерди саған жеткергим келеди…</p>
+<button class="btn" id="apology">Мени кешир, Гүли ❤️</button>
+<button class="btn secondary" id="music" aria-pressed="false">♫ Музыканы қосыў</button>
+<div class="player" id="player" aria-label="Музыка плеери"></div>
 <article class="letter" id="letter">
 <p>Гүли, саған не деп жазыўды да билмей турман. Тек мени түсинсең екен деймен.</p>
-<p>Билемен, соңғы еки ай екеўимиз ушын да оңай болмады. Көп нәрсе болды, бир-биримизди түсинбей қалған ўақытларымыз да болды. Сени ренжиткеним ушын маған ҳақыйқаттан да жаман.</p>
+<p>Билемен, соңғы еки ай екеўимиз ушын да оңай болмады. Көп нәрсе болды, бир-биримизди түсинбей қалған ўақытларымыз да болды. Сени ренжиткеним ушын ҳақыйқаттан да өкинемен.</p>
 <p>Мен саған қыянет қылған жоқпан. Сен ойлаған нәрсе ҳақыйқат емес. Бирақ сениң не ушын ренжиґениңди де түсинемен.</p>
 <p>Мен сеннен бирден кешириўиңди ямаса бәрин умытыўыңды сорамайман. Тек екеўимиз тағы бир рет тыныш сөйлесип көрсек екен деймен.</p>
-<p>Сен мен ушын әлі де қымбатлысаң, Гүли. Сени ҳәм арамыздағы жақсы күнлерди сағындым. Мен саған сөз бенен емес, исим менен де бәрин көрсетким келеди.</p>
+<p>Сен мен ушын әли де қымбатлысаң, Гүли. Сени ҳәм арамыздағы жақсы күнлерди сағындым. Мен саған сөз бенен емес, исим менен де бәрин көрсетким келеди.</p>
 <p>Мени кеширши, Гүли. ❤️</p>
 <p class="sign">Асадбек.</p>
 </article>
-<button class="btn secondary" id="forgive">Я тебя простила ❤️</button>
-<div class="footer">шын жүректен, қысымсыз және құрметпен ❤️</div>
+<button class="btn secondary" id="forgive">Мен сени кеширдим ❤️</button>
+<div class="footer">Шын жүректен, мәжбүрлеместен ҳәм ҳүрмет пенен ❤️</div>
 </section></main>
 <script>
 const emojis=['💗','💕','❤️','💖','♡'];function heart(){const e=document.createElement('span');e.className='float';e.textContent=emojis[Math.floor(Math.random()*emojis.length)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*22)+'px';e.style.animationDuration=(7+Math.random()*8)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),16000)}setInterval(heart,650);
 document.getElementById('apology').addEventListener('click',()=>{document.getElementById('letter').classList.add('show');document.getElementById('apology').textContent='Хатым саған, Гүли ❤️'});
-document.getElementById('forgive').addEventListener('click',()=>{const message='Асадбек, я тебя простила ❤️ — Гүли';const share='https://t.me/share/url?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(message);window.open(share,'_blank','noopener');});
+document.getElementById('forgive').addEventListener('click',()=>{const message='Асадбек, мен сени кеширдим ❤️ — Гүли';const share='https://t.me/share/url?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(message);window.open(share,'_blank','noopener');});
 const musicButton=document.getElementById('music'),player=document.getElementById('player');let musicOn=false;
-musicButton.addEventListener('click',()=>{if(!musicOn){const frame=document.createElement('iframe');frame.title='YouTube музыка';frame.allow='autoplay; encrypted-media; picture-in-picture';frame.allowFullscreen=true;frame.src='https://www.youtube-nocookie.com/embed/UoXcADETATI?autoplay=1&loop=1&playlist=UoXcADETATI';player.replaceChildren(frame);player.classList.add('show');musicButton.textContent='♫ Музыканы тоқтату';musicButton.setAttribute('aria-pressed','true');musicOn=true}else{player.replaceChildren();player.classList.remove('show');musicButton.textContent='♪ Әуенді қосу';musicButton.setAttribute('aria-pressed','false');musicOn=false}});
+musicButton.addEventListener('click',()=>{if(!musicOn){const frame=document.createElement('iframe');frame.title='Музыка';frame.allow='autoplay; encrypted-media; picture-in-picture';frame.allowFullscreen=true;frame.src='https://www.youtube-nocookie.com/embed/UoXcADETATI?autoplay=1&loop=1&playlist=UoXcADETATI';player.replaceChildren(frame);player.classList.add('show');musicButton.textContent='♫ Музыканы тоқтатыў';musicButton.setAttribute('aria-pressed','true');musicOn=true}else{player.replaceChildren();player.classList.remove('show');musicButton.textContent='♫ Музыканы қосыў';musicButton.setAttribute('aria-pressed','false');musicOn=false}});
 </script></body></html>
